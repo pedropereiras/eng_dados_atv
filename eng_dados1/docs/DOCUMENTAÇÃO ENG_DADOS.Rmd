@@ -1,0 +1,50 @@
+---
+title: "DOCUMENTAÇÃO ENG_DADOS"
+date: "2026-08-25"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Pergunta de negócio que o grupo quer responder?  
+
+#### Pessoas de 14 anos ou mais de idade, total, na força de trabalho, ocupadas, desocupadas, fora da força de trabalho, em situação de informalidade e respectivas taxas e níveis, por sexo. 
+
+## Público/uso pretendido da resposta?  
+
+#### Pesquisadores, estudantes e pessoas interessadas em analisar o mercado de trabalho brasileiro, analisar e compreender a evolução da participação na força de trabalho, da desocupação e da informalidade, considerando os sexos diferenças entre homens e mulheres ao longo do tempo.  
+
+## Critério de sucesso do projeto? 
+
+####Se os dados do IBGE foram extraídos, tratados e organizados corretamente, permitindo responder à pergunta de negócio definida pelo grupo sobre os indicadores do mercado de trabalho.   
+
+## Quais agregados/variáveis  do IBGE foram explorados? 
+
+#### (agregados) 4093-Pessoas de 14 anos ou mais de idade, total, na força de trabalho, ocupadas, desocupadas, fora da força de trabalho, em situação de informalidade e respectivas taxas e níveis, por sexo.   (variáveis)  4099-Taxa de desocupação, na semana de referência, das pessoas de 14 anos ou mais de idade. 4096 - Taxa de participação na força de trabalho 12466 - Taxa de informalidade. 
+
+## Granularidade disponível (geográfica, temporal)?  
+
+#### Nível Geográfico N7- Região metropolitana. Granularidade Disponível: Mensal.  
+
+## Problemas de qualidade identificados (valores ausentes, cobertura incompleta, inconsistências)?  
+
+#### Até o momento, não foram identificados problemas significativos de qualidade nos dados. 
+
+## Quais tratamentos serão necessários (tipos, valores ausentes, específicos de estados/variáveis)?  
+
+#### Serão verificadas possíveis ocorrências de valores ausentes e inconsistências nas variáveis selecionadas. Além disso, os dados serão organizados e padronizados de acordo com as categorias de sexo e as variáveis analisadas, realizar a conversão dos tipos de dados e principalmente dos períodos. 
+
+## Formato final que os dados devem assumir (ex.: esquema de tabela, colunas)?  
+
+#### Os dados deverão ser organizados em uma tabela estruturada, contendo colunas para o período, localização geográfica, sexo e os indicadores analisados que serão taxa de participação na força de trabalho, taxa de desocupação e taxa de informalidade. 
+
+## Critérios que o grupo usará para considerar os dados "prontos"?  
+
+#### Os dados serão considerados prontos quando todas as variáveis selecionadas forem extraídas e organizadas corretamente, os tipos de dados estiverem padronizados, possíveis valores ausentes ou inconsistências forem verificados e tratados. 
+
+## Como o gasoduto deverá rodar de forma recorrente; como o código será versionado? 
+
+#### O gasoduto deverá ser executado de forma recorrente para realizar a extração e atualização dos dados disponíveis na API do IBGE. O código será versionado utilizando Git e armazenado 
+em um repositório no GitHub.
